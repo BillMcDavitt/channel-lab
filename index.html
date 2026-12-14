@@ -1,0 +1,185 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Channel Lab | The Channel Restorationist</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f6;color:#193638;font:14px Arial,sans-serif;--green:#087970;--line:#dce5e4;font-variant-numeric:tabular-nums}header{background:#103c3c;color:white}header>div,main{width:min(1260px,94%);margin:auto}.row,nav,button,.brand{display:flex;align-items:center;gap:10px}.row{flex-wrap:wrap;justify-content:space-between}header .row{min-height:72px;padding:12px 0}.brand{font-size:21px;letter-spacing:-.7px;font-weight:bold}.brand span{font-size:13px;font-weight:400;letter-spacing:.1px;color:#c3dad7;border-left:1px solid #54716f;padding:5px 16px;margin-left:8px}button,input,select,textarea{font:inherit;color:inherit;background:white;border:1px solid #ccd9d8;border-radius:7px;padding:10px 12px;min-width:0}button{cursor:pointer;font-size:13px;font-weight:600;justify-content:center;gap:7px}button:hover{background:#e8f5f1;color:#075850}header button{background:transparent;border-color:#628583}header .primary{background:#b5edda;color:#103c3c}button svg,h2 svg{width:17px;height:17px}.primary{background:var(--green);color:white;border-color:transparent}.title{margin:27px 0 22px}h1{font-size:27px;letter-spacing:-.8px;margin:0}h2{font-size:17px;letter-spacing:-.35px;margin:0;display:flex;align-items:center;gap:9px}h2 svg{color:var(--green);width:20px;height:20px}small,p{color:#597174;line-height:1.55;font-size:13px}.tag{font-size:12px;color:#11695e;background:#dcf1eb;padding:5px 9px;border-radius:6px}.layout{display:grid;grid-template-columns:290px minmax(0,1fr);gap:20px;align-items:start}section,aside{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:0 2px 4px #0c383706;overflow:hidden}aside>div,section>.row,details{padding:19px 21px}aside>div+div,details,.stage{border-top:1px solid var(--line)}label{display:block;font-size:13px;color:#415c60;margin-top:15px}input,select,textarea{width:100%;margin-top:7px;color:#163335;font-size:14px}h1{overflow-wrap:anywhere;max-width:80vw}dialog details{padding:12px 0;margin-top:12px}input:focus,select:focus,textarea:focus{outline:2px solid #54b5ac}.pair,.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}summary{cursor:pointer;font-weight:bold}aside button{width:100%;margin-top:14px;color:var(--green)}.stats{grid-template-columns:repeat(4,1fr);margin:16px 0;gap:14px}.stats section{padding:17px}.stats strong{display:block;font-size:25px;letter-spacing:-.7px;margin-top:9px}.stats small{font-weight:400;letter-spacing:0}.stats section:first-child{background:#e1f5ee;border-color:#bce4d9;color:#09685c}.legend{font-size:12px;color:#50696b;display:flex;align-items:center;gap:8px}.legend i{display:inline-block;width:22px;border-bottom:3px solid #846442}.legend i+i{border-color:#088bc0;margin-left:9px}#chart svg,#curve svg{width:100%;display:block}.stage{background:#f9fbfb;display:flex;align-items:center;gap:18px!important;flex-wrap:nowrap;padding:12px 22px!important}input[type=range]{flex:1;accent-color:#07867d;padding:0;margin:0}.stage b{white-space:nowrap}.stage output{color:#08756d;background:#def1ed;padding:7px 11px;border-radius:5px;font-weight:bold;white-space:nowrap}.tabs{border-bottom:1px solid var(--line);gap:18px}.tabs button{border:0;border-bottom:3px solid transparent;border-radius:0;padding:16px 2px;color:#577072}.tabs .on{border-color:var(--green);color:var(--green)}#bottom>.row{padding:0 20px}.scroll{max-height:380px;overflow:auto}table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:13px}td,th{padding:12px 16px;border-bottom:1px solid var(--line)}th{position:sticky;top:0;background:#f5f8f8;color:#51696c}tbody tr{cursor:pointer}tr:hover,.current{background:#e6f6f3}dialog{width:min(500px,95%);border:0;border-radius:14px;color:inherit;padding:24px}dialog::backdrop{background:#102d3266}textarea{font:14px/1.5 monospace;resize:vertical}#err,#issue{color:#a63f16;background:#fff1dc;padding:14px}#err:empty,#issue:empty,[hidden]{display:none!important}footer,#fits{padding:20px;color:#586d70;line-height:1.6;font-size:13px}.compact{border:none;background:transparent;padding:6px}.unit{color:#677e80}.wide{grid-column:1/-1}nav{flex-wrap:wrap}
+@media(max-width:1000px){.layout{grid-template-columns:245px minmax(0,1fr);gap:12px}.stats{grid-template-columns:1fr 1fr}.brand span{display:none}.tabs{gap:8px}aside>div,details{padding:15px}}
+@media(max-width:760px){.layout{display:flex;flex-direction:column}aside,article{width:100%}article{order:-1}.title{margin:16px 0}h1{font-size:22px}.stage{gap:8px!important;padding:10px!important}.row{gap:8px}.stats strong{font-size:21px}header button{padding:8px}.stats{gap:8px}.tabs button{padding:12px 0}#chart,#curve{overflow:auto}#chart svg,#curve svg{min-width:0}}
+@media print{header,button,footer{display:none}.layout{display:block}.scroll{max-height:none;overflow:visible}table{font-size:9px}td,th{padding:4px}section{overflow:visible}aside{break-after:page}}
+</style>
+<header><div class=row><div class=brand><svg width="37" height="37" viewBox="0 0 40 40" fill="none" stroke="#91e4ca" stroke-width="3" stroke-linecap="round"><path d="M3 12Q10 5 19 11T37 10M3 20Q10 13 19 19T37 18M3 28Q10 21 19 27T37 26"/></svg>Channel Lab<span>The Channel Restorationist</span></div><nav><button onclick="help.showModal()" data-i="help">Guide</button><button onclick="upload.click()" data-i="up">Import</button><button class=primary onclick="savePlan()" data-i="down">Save project</button></nav></div></header>
+<main><div class="row title"><nav><h1 id=title>Cedar Creek · XS-01</h1><button class=compact aria-label="Edit project" onclick="edit()" data-i="edit"></button><span class=tag id=sample>Sample data</span></nav><nav><button onclick="edit()" data-i="points">Edit survey</button><button class=primary onclick="csv()" data-i="down">Export CSV</button></nav></div>
+<div class=layout><aside id=settings><div><h2 data-i="sliders">Analysis settings</h2>
+<label>Units<select id=units><option value=ft>US customary (ft)</option><option value=m>Metric (m)</option></select></label>
+<label>Resistance method<select id=method><option>Manning’s n</option><option>Jarrett</option><option>Thorne &amp; Zevenbergen</option></select></label>
+<label id=rough>Roughness coefficient (n)<input id=n value="0.035"></label>
+<label id=grain hidden>D84 (mm)<input id=d84 value="80"></label>
+<label>Water surface slope (ft/ft)<input id=s value="0.003"></label></div>
+<div><h2 data-i="water">Stage range</h2><div class=pair><label>Low (<span class=unit></span>)<input id=low value="100"></label><label>High (<span class=unit></span>)<input id=high value="106"></label></div><label>Increment (<span class=unit></span>)<input id=step value="0.25"></label></div>
+<details><summary>Advanced settings</summary><label>High-stage slope<input id=s2 placeholder="Same as low"></label><label>High-stage n<input id=n2 placeholder="Same as low"></label><label>Section breaks by station<input id=cuts placeholder="e.g. 20, 60"></label><p>Up to four breaks. For Manning’s method, enter one n or a comma-separated list from left to right in each roughness field.</p><label>Sediment transport<select id=bed><option>Off</option><option>Parker 1990</option><option>Parker 1982</option><option>Ackers–White (sand)</option></select></label><label>D50 (mm)<input id=d50 value=32></label></details>
+<div><button onclick="resetSample()" data-i="reset" style="margin:0">Restore sample</button></div></aside>
+<article><div id=err role=alert></div><div id=valid><section id=profile><div class=row><h2>Cross-section profile</h2><nav><span class=legend><i></i>Channel bed<i></i>Water surface</span><button class=compact data-i="expand" aria-label="Expand profile" onclick="document.fullscreenElement?document.exitFullscreen():$('profile').requestFullscreen()"></button></nav></div><div id=chart></div><div class="row stage"><b>Water stage</b><input type=range aria-label="Water stage" id=slider min=0 value=14 max=24><output id=level></output></div></section>
+<div id=stats class=stats></div>
+<section id=bottom><div class=row><nav class=tabs><button class=on onclick="view(0)">Hydraulics</button><button onclick="view(1)">Rating curves</button><button onclick="view(2)">Survey points</button><button onclick="compare.showModal()">Compare</button></nav><small id=count></small></div><div id=table class=scroll></div><div id=plots hidden><div id=curve></div><div id=fits></div></div></section>
+<footer id=note></footer></div></article></div></main>
+<input type=file id=upload hidden accept=".csv,.txt,.sec,.json">
+<dialog id=editor><div class=row><h2>Survey data</h2><button onclick="editor.close()">Close</button></div><label>Project name<input id=project maxlength=70></label><div class=pair><label>Station column<input id=xc value=1 type=number min=1></label><label>Elevation column<input id=yc value=2 type=number min=1></label></div><label><input type=checkbox style="width:auto" id=under> Allow undercut banks</label><details><summary>Field corrections</summary><label>Survey method<select id=survey><option>Station and elevation</option><option>Rod and level · slope distance</option><option>Sag tape · depth below tape</option></select></label><p>Use the full tape from station zero to the right support. Enter right minus left support elevation. Rod and level preserves elevations. Sag tape uses horizontal tension and weight per unit length in consistent force and length units.</p><label>Support elevation difference<input id=rise value=0></label><label>Left support elevation<input id=datum value=0></label><label>Horizontal tension<input id=tension></label><label>Weight per unit length<input id=weight></label></details><label id=instruction></label><textarea aria-label="Survey points" id=raw rows=10></textarea><p id=issue></p><div class=row><button onclick="download('survey.sec',points.map(p=>p.join(',')).join('\n'))">Save applied SEC</button><button onclick="raw.value='';raw.focus()">Clear points</button><button class=primary onclick="applySurvey()">Apply survey</button></div></dialog>
+<dialog id=compare><div class=row><h2>Compare surveys</h2><button onclick="compare.close()">Close</button></div><p>Paste the earlier survey below. The current profile is the later survey. Use the same units and datum, with strictly increasing stations. Optional offsets shift the earlier survey to align a stable point.</p><textarea id=prior rows=7 aria-label="Earlier survey"></textarea><div class=pair><label>Station offset<input id=dx value=0></label><label>Elevation offset<input id=dy value=0></label><label>Start station<input id=fromX placeholder="Overlap start"></label><label>End station<input id=toX placeholder="Overlap end"></label></div><p id=delta></p><button class=primary onclick="difference()">Calculate change</button></dialog><dialog id=help><div class=row><h2>Using Channel Lab</h2><button onclick="help.close()">Close</button></div><p>Select the units of your survey first. Import a SEC, CSV or text file, or paste points in Edit survey. Separate columns with spaces, commas or tabs. Use a single optional header. Trace the bed from left to right. Enable undercuts only for a simple, non-crossing survey with outermost endpoints. Repeated stations form vertical walls.</p><p>New geometry resets the range. Check the slope, stages and roughness before using results. Changing units converts coordinates and stages. Stage is absolute water surface elevation. Move the slider or choose a table row to inspect flow.</p><p>Save project downloads a JSON file. Import it to resume. CSV contains all stages. Files stay on this device. Reloading restores the sample.</p><p>Independent uniform-flow estimates based on USDA RMRS-GTR-147. All wet pockets contribute. * indicates vertical extension beyond a surveyed bank. Check empirical method limits and validate before design use. Nelson and legacy plan files are unsupported.</p><button onclick="window.print()">Print current view</button></dialog>
+<script>
+const $=id=>document.getElementById(id),v=id=>$(id).value.trim(),num=id=>v(id)?Number(v(id)):NaN
+const icons={help:'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0M9 9a3 3 0 1 1 4 3l-1 1v1M12 17h.1',up:'M12 16V3m-5 5 5-5 5 5M3 15v6h18v-6',down:'M12 3v13m-5-5 5 5 5-5M3 15v6h18v-6',edit:'M3 21l5-1L21 7l-4-4L4 16zM14 6l4 4',points:'M3 3h18v18H3zM3 9h18M3 15h18M10 3v18',expand:'M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6',water:'M2 7q5-4 10 0t10 0M2 13q5-4 10 0t10 0M2 19q5-4 10 0t10 0',sliders:'M3 6h5m4 0h9M3 12h11m4 0h3M3 18h3m4 0h11M8 4v4m8 2v4m-8 2v4',reset:'M3 10a9 9 0 1 1 1 7M3 4v6h6'}
+document.querySelectorAll('[data-i]').forEach(e=>e.insertAdjacentHTML('afterbegin','<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"><path d="'+icons[e.dataset.i]+'"/></svg>'))
+let points=[[0,106.6],[5,106.3],[10,105.8],[14,105.7],[18,105],[22,103.1],[26,102.2],[31,101.7],[35,100.6],[40,100],[44,100.3],[48,100.2],[53,101.1],[58,101.4],[62,102],[66,103.8],[70,105.2],[75,105.5],[80,106.4]],rows=[],tab=0,u='ft',breaks=[],headers=[],fields=[...document.querySelectorAll('aside input,aside select')],fmt=x=>x.toFixed(2),round=x=>+x.toPrecision(10)
+function check(ok,msg){if(!ok)throw Error(msg)}
+function validate(p,allow=true){check(Array.isArray(p)&&p.length>=2&&p.length<=5000&&p.every((a,i)=>Array.isArray(a)&&a.length===2&&a.every(Number.isFinite)&&(allow||!i||a[0]>=p[i-1][0])&&a[0]>=p[0][0]&&a[0]<=p.at(-1)[0])&&p.at(-1)[0]>p[0][0],'Use 2–5,000 numeric points in increasing station order. Check the undercut option if needed.')}
+function plan(){return {points,title:$('title').textContent,inputs:Object.fromEntries(fields.map(e=>[e.id,e.value])),stage:+slider.value}}
+const initial=plan()
+function restore(p){validate(p.points);check(typeof p.title==='string'&&fields.every(e=>typeof p.inputs[e.id]==='string'&&(!e.options||[...e.options].some(o=>o.value===p.inputs[e.id]))),'Invalid project');points=p.points;$('title').textContent=p.title;fields.forEach(e=>e.value=p.inputs[e.id]);u=v('units');sample.hidden=p!==initial;draw(p.stage)}
+function resetSample(){if(confirm('Replace current work with the sample?'))restore(initial)}
+function download(file,data){let a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type:'application/octet-stream'}));a.download=file;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)}
+function savePlan(){download('channel.json',JSON.stringify(plan()))}
+function csv(){if(!rows.length)return alert("Correct settings before exporting.");if(rows.length)download('hydraulics.csv',[headers.concat('Extrapolated'),...rows.map(r=>r.values.concat(r.extra?'yes':'no'))].join('\r\n'))}
+function edit(data,name){$('project').value=name||$('title').textContent;raw.value=data??points.map(a=>a.join(', ')).join('\n');under.checked=!data&&points.some((a,i)=>i&&a[0]<points[i-1][0]);survey.selectedIndex=0;xc.value=1;yc.value=2;issue.textContent='';instruction.textContent='Station and elevation ('+u+') · one point per line';editor.showModal()}
+upload.onchange=async()=>{let file=upload.files[0];upload.value='';if(!file)return;try{check(file.size<2000000,'Maximum file size is 2 MB');let data=await file.text();if(/\.json$/i.test(file.name))restore(JSON.parse(data));else edit(data,file.name.replace(/\.[^.]+$/,''))}catch(e){alert(e.message)}}
+function difference(){try{
+let old=v('prior').split(/\r?\n/).filter(a=>a.trim()&&!/^[;*#]/.test(a)).map(a=>{let [x,y]=a.trim().split(/[,\s]+/);return [+x+num('dx'),Number(y?.replace(/s$/i,''))+num('dy')]})
+validate(old,false)
+for(let p of [points,old])check(p.every(([x],i)=>!i||x>p[i-1][0]),'Comparison requires strictly increasing stations.')
+let l=Math.max(old[0][0],points[0][0]),r=Math.min(old.at(-1)[0],points.at(-1)[0]),a=v('fromX')?num('fromX'):l,b=v('toX')?num('toX'):r
+check(a>=l&&b<=r&&a<b,'Choose an interval within both surveys.')
+function interp(p,x){let i=p.findIndex(t=>t[0]>=x);if(!i)return p[0][1];let [s,h]=p[i-1];return h+(p[i][1]-h)*(x-s)/(p[i][0]-s)}
+let xs=[a,...[...points,...old].map(p=>p[0]).filter(x=>x>a&&x<b).sort((x,y)=>x-y),b],z=x=>interp(old,x)-interp(points,x),cut=0,net=0
+for(let i=1;i<xs.length;i++){let h=z(xs[i-1]),k=z(xs[i]),w=xs[i]-xs[i-1];net+=w*(h+k)/2;cut+=w*(Math.max(h,0)+Math.max(k,0))/2*(h*k<0?Math.max(h,k)/Math.abs(h-k):1)}
+delta.textContent='Stations '+a+' to '+b+' '+u+' · Scour '+fmt(cut)+' '+u+'² · Fill '+fmt(cut-net)+' '+u+'² · Net scour '+fmt(net)+' '+u+'²'
+}catch(e){delta.textContent=e.message}}
+function applySurvey(){try{
+let p=[],skip=true
+for(let line of v('raw').split(/\r?\n/)){line=line.trim();if(!line||/^[;*#]/.test(line))continue
+let a=line.includes(',')?line.split(','):line.split(/\s+/),b=[num('xc'),num('yc')].map(i=>a[i-1]?.trim()?Number(a[i-1].trim().replace(/s$/i,'')):NaN)
+if(skip&&b.every(isNaN)&&/^[a-z]/i.test(line)){skip=false;continue}skip=false;check(b.every(Number.isFinite),'Check row: '+line);p.push(b)}
+validate(p,under.checked)
+if(survey.selectedIndex){
+let L=p.at(-1)[0],dz=num('rise')
+check(!under.checked&&p[0][0]===0&&Math.abs(dz)<L,'Use zero start, no undercuts and a support rise smaller than tape length.')
+if(survey.selectedIndex===1)p=p.map(([x,y])=>[x*Math.sqrt(1-(dz/L)**2),y])
+else{
+check(num('tension')>0&&num('weight')>0&&Number.isFinite(num('datum')),'Enter positive horizontal tension and tape weight, and a left datum.')
+let a=num('tension')/num('weight'),t=Math.atanh(dz/L)-Math.asinh(Math.sqrt(L*L-dz*dz)/(2*a)),b=Math.sinh(t)
+p=p.map(([s,d])=>{let c=b+s/a;return [round(a*(Math.asinh(c)-t)),round(num('datum')+s*(b+c)/(Math.hypot(1,c)+Math.hypot(1,b))-d)]})
+p[0][0]=0
+}
+validate(p,false)}
+if(JSON.stringify(points)!==JSON.stringify(p)){points=p;let y=p.map(a=>a[1]),l=Math.min(...y),h=Math.min(y[0],y.at(-1));if(h<=l)h=Math.max(l+1,...y);low.value=l;high.value=h;step.value=round((h-l)/20);cuts.value='';slider.value=0}
+$('title').textContent=v('project')||'Untitled survey';sample.hidden=true;editor.close();draw(+slider.value||10)
+}catch(e){issue.textContent=e.message}}
+const list=id=>v(id)?v(id).split(',').map(x=>x.trim()?Number(x):NaN):[]
+function sectionGeometry(p,z,left,right){
+let A=0,P=0,W=0,M=0
+for(let i=1;i<p.length;i++){
+let [x,a]=p[i-1],[y,b]=p[i],h=z-a,k=z-b
+if(Math.max(h,k)<=0)continue
+let f=Math.min(h,k)<0?Math.max(h,k)/Math.abs(k-h):1,w=(y-x)*f
+A+=w*(Math.max(h,0)+Math.max(k,0))/2;W+=w;P+=Math.hypot(y-x,b-a)*f;M=Math.max(M,h,k)
+}
+if(left)P+=Math.max(0,z-p[0][1])
+if(right)P+=Math.max(0,z-p.at(-1)[1])
+return {A,P,W,M,R:P?A/P:0,D:W?A/W:0}}
+function calculate(z,t,parts,slope,ns,ne){
+let A=0,P=0,W=0,Q=0,N=0,B=0,M=0,ft=u==='ft',scale=ft?.3048:1,g=ft?32.2:9.80665,method=$('method').selectedIndex
+let sub=parts.map((p,i)=>{
+let a=sectionGeometry(p,z,i===0,i===parts.length-1),{R,D}=a
+let n=ns[i]*(1-t)+ne[i]*t,V=0,C=(ft?1.486:1)*R**(2/3)*Math.sqrt(slope)
+if(R){
+if(method===1)n=.39*slope**.38*(R*scale/.3048)**(-.16)
+if(method===2){
+let r=R*scale*1000/num('d84')
+V=Math.sqrt(g*R*slope)*(r>1?5.62*Math.log10(11.1*(R/a.M)**(-.314)*r/3.5):(r/.365)**2.34*(a.W/D)**(7*(.039-.139*Math.log10(r)-.08)));n=C/V
+}else V=C/n
+if(bed.selectedIndex===3){
+let d=num('d50')/1000,Dm=D*scale,Vm=V*scale,star=Math.sqrt(9.80665*R*scale*slope),G=d*Math.cbrt(9.80665*1.65/1e-12),l=Math.log10(G),coarse=G>60
+let j=coarse?0:1-.56*l,threshold=coarse?.17:.23/Math.sqrt(G)+.14,m=coarse?1.5:9.66/G+1.34,c=coarse?.025:10**(2.86*l-l*l-3.53)
+check(10*Dm>d,'Water too shallow for Ackers–White. Raise the low stage.')
+let F=star**j/Math.sqrt(9.80665*d*1.65)*(Vm/(Math.sqrt(32)*Math.log10(10*Dm/d)))**(1-j)
+B+=c*Math.max(0,F/threshold-1)**m*2.65*d/Dm*(Vm/star)**j*1000*Vm*a.A*scale**2
+}else if(bed.selectedIndex){
+let d=num('d50')/1000,T=R*scale*slope/(1.65*d),F=T/(1.18*.028),L=bed.selectedIndex===1?(F<1?.00218*F**14.2:F<1.59?.00218*Math.exp(14.2*(F-1)-9.28*(F-1)**2):11.93*(1-.853/F)**4.5):(F<.8?0:F<1.65?.0025*Math.exp(14.2*(F-1)-9.28*(F-1)**2):11.2*(1-.822/F)**4.5)
+B+=L*T**1.5*Math.sqrt(1.65*9.80665*d**3)*2650*a.W*scale
+}}
+check(a.A>=-1e-9&&a.W>=-1e-9,'Check survey order and undercut geometry.');let q=a.A*V;Q+=q;A+=a.A;W+=a.W;P+=a.P;M=Math.max(M,a.M);N+=q*(n||0);return q})
+let R=P?A/P:0,V=A?Q/A:0,D=W?A/W:0
+let values=[z,Q,V,A,W,R,D,P,Q?N/Q:0,slope,(ft?62.4:9806.65)*R*slope,M,D?V/Math.sqrt(g*D):0]
+if(bed.selectedIndex)values.push(B)
+if(parts.length>1)values.push(...sub)
+check(values.every(Number.isFinite),'Calculation outside numeric range.')
+return {z,Q,V,A,W,R,values,extra:z>Math.min(points[0][1],points.at(-1)[1])+1e-9}}
+function draw(index=+slider.value){delta.textContent="";
+try{
+let lo=num('low'),hi=num('high'),inc=num('step'),S=num('s'),H=v('s2')?num('s2'):S,m=$('method').selectedIndex
+rough.hidden=m!==0;grain.hidden=m!==2;$('n2').parentElement.hidden=m!==0
+document.querySelectorAll('.unit').forEach(e=>e.textContent=u);$('s').parentElement.firstChild.nodeValue='Water surface slope ('+u+'/'+u+')'
+check([lo,hi,inc].every(Number.isFinite)&&hi>lo&&inc>0&&(hi-lo)/inc<=1000,'Enter increasing stage limits and a positive increment for up to 1,001 stages.')
+check(S>0&&H>0&&S<=1&&H<=1,'Slopes must be greater than 0 and at most 1.')
+check(m!==2||num('d84')>0,'Enter a positive D84.');check(!bed.selectedIndex||num('d50')>0,'Enter a positive D50.')
+breaks=list('cuts');check(breaks.length<=4&&breaks.every((x,i)=>x>(i?breaks[i-1]:points[0][0])&&x<points.at(-1)[0]),'Use up to four increasing interior station breaks.')
+check(bed.selectedIndex!==3||num('d50')>=.04&&num('d50')<=2.5,'Ackers–White requires D50 from 0.04 to 2.5 mm.')
+check(!breaks.length||points.every((a,i)=>!i||a[0]>=points[i-1][0]),'Remove section breaks for undercut profiles.')
+let parts=[[points[0]]]
+for(let b of points.slice(1)){
+let a=parts.at(-1).at(-1),c
+while((c=breaks[parts.length-1])<b[0]){
+let p=[c,a[1]+(b[1]-a[1])*(c-a[0])/(b[0]-a[0])];if(c!==a[0])parts.at(-1).push(p);parts.push([p])}
+parts.at(-1).push(b)}
+function coeff(id){let l=m?[.035]:list(id);check((l.length===1||l.length===parts.length)&&l.every(a=>a>=.01&&Number.isFinite(a)),'Enter n ≥ 0.01 for all sections or one per section.');return parts.map((_,i)=>l[i]??l[0])}
+let ns=coeff('n'),ne=v('n2')?coeff('n2'):ns
+headers=['Stage ('+u+')','Discharge ('+u+'³/s)','Velocity ('+u+'/s)','Area ('+u+'²)','Top width ('+u+')','Radius ('+u+')','Mean depth ('+u+')','Wetted perimeter ('+u+')','Manning n','Slope','Shear ('+(u==='ft'?'lbf/ft²':'Pa')+')','Max depth ('+u+')','Froude']
+if(bed.selectedIndex)headers.push(bed.selectedIndex===3?'Ackers-White total (kg/s)':'Parker bed load (kg/s)')
+if(parts.length>1)parts.forEach((_,i)=>headers.push('Q'+(i+1)+' ('+u+'³/s)'))
+let size=Math.ceil((hi-lo)/inc-1e-9)||1
+rows=Array.from({length:size+1},(_,i)=>{let z=i===size?hi:lo+i*inc,t=(z-lo)/(hi-lo);return calculate(z,t,parts,S*(1-t)+H*t,ns,ne)})
+slider.max=size;slider.value=Math.min(size,index);err.textContent='';valid.hidden=false;view(tab);update()
+}catch(e){rows=[];valid.hidden=true;err.textContent=e.message}}
+settings.onchange=e=>{
+if(e.target===units){let f=u==='ft'?.3048:1/.3048;u=v('units');points=points.map(a=>a.map(x=>round(x*f)));for(let id of ['low','high','step','cuts'])$(id).value=list(id).map(x=>round(x*f)).join(', ')}
+draw()}
+function graph(data,xlabel,ylabel,water=false){
+let X=data.map(p=>p[0]),Y=data.map(p=>p[1]),xmin=Math.min(...X),xmax=Math.max(...X),min=Math.min(...Y),max=Math.max(...Y)
+if(water){min=Math.min(min,num('low'));max=Math.max(max,num('high'))}
+if(max===min)max++;if(xmin===xmax)xmax++
+let d=10**Math.floor(Math.log10((max-min)/5)),dy=[1,1.5,2,2.5,5,10].map(x=>x*d).find(x=>x>=(max-min)/6)||10*d
+let y0=Math.floor(min/dy)*dy,y1=Math.ceil(max/dy)*dy
+if(water&&min-y0<dy*.1)y0-=dy
+let x=a=>74+704*(a-xmin)/(xmax-xmin),y=a=>260-238*(a-y0)/(y1-y0),path=data.map(([a,b])=>x(a)+','+y(b)).join(' ')
+let svg='<svg viewBox="0 0 802 320" role="img" aria-label="'+ylabel+' vs '+xlabel+'" font-family="Arial" font-size="12" fill="#597174" text-anchor="middle"><defs><pattern id="soil" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="#f3ede1"/><path d="M0 8L8 0" stroke="#e5d9c4"/></pattern><linearGradient id="lake" x2="0" y2="1"><stop stop-color="#b8e6f8"/><stop offset="1" stop-color="#62bee4"/></linearGradient></defs>'
+for(let i=0;i<=8;i++){let a=xmin+(xmax-xmin)*i/8;svg+='<path stroke="#e3ebeb" stroke-dasharray="4 4" d="M'+x(a)+' 22V260"/><text x="'+x(a)+'" y="281">'+(+a.toPrecision(5))+'</text>'}
+for(let i=0;i<=Math.round((y1-y0)/dy)&&i<15;i++){let a=y0+i*dy;svg+='<path stroke="#dce5e6" stroke-dasharray="4 4" d="M74 '+y(a)+'H778"/><text text-anchor="end" x="63" y="'+(y(a)+4)+'">'+round(a)+'</text>'}
+if(water){
+let h=y(rows[+slider.value].z)
+svg+='<rect x="74" width="704" y="'+h+'" height="'+(260-h)+'" fill="url(#lake)"/><path d="M74 '+h+'H778" stroke="#048cbe" stroke-width="2.5"/><polygon points="74,260 '+path+' 778,260" fill="url(#soil)"/>'
+for(let c of breaks)svg+='<path d="M'+x(c)+' 22V260" stroke="#956027" stroke-dasharray="6 4"/>'
+}
+let color=water?'#846442':'#087970'
+svg+='<polyline fill="none" points="'+path+'" stroke="'+color+'" stroke-width="2.6" stroke-linejoin="round"/>'
+data.forEach(([a,b],i)=>{if(data.length<200||i%Math.ceil(data.length/180)===0)svg+='<circle cx="'+x(a)+'" cy="'+y(b)+'" r="3.6" stroke="'+color+'" stroke-width="2" fill="white"><title>'+round(a)+', '+round(b)+'</title></circle>'})
+return svg+'<text x="426" y="309">'+xlabel+'</text><text transform="translate(16 141)rotate(-90)">'+ylabel+'</text></svg>'}
+function update(){
+let a=rows[+slider.value];if(!a)return
+chart.innerHTML=graph(points,'Station ('+u+')','Elevation ('+u+')',true)
+level.textContent=round(a.z)+' '+u+(a.extra?' *':'')
+stats.innerHTML=[['Discharge',a.Q,'³/s'],['Mean velocity',a.V,'/s'],['Flow area',a.A,'²'],['Top width',a.W,'']].map(([l,x,k])=>'<section>'+l+'<strong>'+fmt(x)+' <small>'+u+k+'</small></strong></section>').join('')
+document.querySelectorAll('tbody tr').forEach((tr,i)=>tr.classList.toggle('current',tab===0&&i===+slider.value))
+}
+slider.oninput=update
+function fit(key,label){
+let p=rows.filter(a=>a.Q>0&&a[key]>0).map(a=>[Math.log(a.Q),Math.log(a[key])])
+if(p.length<5)return label+' requires five positive pairs.'
+let mean=i=>p.reduce((s,a)=>s+a[i],0)/p.length,x=mean(0),y=mean(1),xx=0,xy=0,yy=0
+for(let [a,b] of p){xx+=(a-x)**2;xy+=(a-x)*(b-y);yy+=(b-y)**2}
+if(!xx||!yy)return 'Insufficient variation'
+return label+' = '+Math.exp(y-xy/xx*x).toPrecision(5)+' × Q<sup>'+round(xy/xx).toPrecision(5)+'</sup> · R² = '+(xy**2/(xx*yy)).toFixed(5)+' · n = '+p.length}
+function view(i){
+tab=i;document.querySelectorAll('.tabs button').forEach((e,j)=>e.classList.toggle('on',j===i))
+table.hidden=i===1;plots.hidden=i!==1;count.textContent=i===2?points.length+' points':rows.length+' stages'
+note.textContent=(rows.some(a=>a.extra)?'* Vertical bank extension. ':'')+(bed.selectedIndex===3?'Ackers–White estimate assumes viscosity 10⁻⁶ m²/s, specific gravity 2.65 and α = 10. ':bed.selectedIndex?'Parker estimate uses mean section shear, sediment density 2,650 kg/m³ and critical Shields stress 0.028. ':'')+'Uniform flow estimate · Verify inputs and results before design use.'
+if(i===1){curve.innerHTML=graph(rows.map(a=>[a.Q,a.z]),headers[1],headers[0])+graph(rows.map(a=>[a.Q,a.R]),headers[1],headers[5]);fits.innerHTML=fit('z','Stage')+'<br>'+fit('R','Hydraulic radius');return}
+let h=i?['Point','Station ('+u+')','Elevation ('+u+')']:headers
+table.innerHTML='<table><thead><tr>'+h.map(s=>'<th>'+s+'</th>').join('')+'</tr></thead><tbody>'+(i?points:rows).map((a,j)=>'<tr onclick="'+(i?'edit()':'slider.value='+j+';update()')+'" class="'+(!i&&j===+slider.value?'current':'')+'">'+(i?[j+1,...a]:a.values).map((x,k)=>'<td>'+(i||!k?round(x):k===8||k===9||k>=13?+x.toPrecision(5):x.toFixed(3))+(!i&&k===1&&a.extra?' *':'')+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+draw()
+</script></html>
