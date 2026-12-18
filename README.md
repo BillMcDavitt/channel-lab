@@ -1,6 +1,6 @@
 # Single Cross-section analysis | The Channel Restorationist
 
-**[Launch Channel Lab](https://billmcdavitt.github.io/channel-lab/)** · [Try the sample survey](#try-the-cedar-creek-survey) · [Bring your own data](#bring-your-own-data)
+**[Launch the Single cross section analyzer ](https://billmcdavitt.github.io/channel-lab/)** · [Try the sample survey](#try-the-cedar-creek-survey) · [Bring your own data](#bring-your-own-data)
 
 Channel Lab is an independent, browser-based adaptation of **WinXSPRO**, the stream channel cross-section analysis software developed with the U.S. Forest Service. Use a surveyed cross section to explore how water depth, width, velocity, and discharge change as the water rises. If you surveyed the same reach twice, you can also see where the bed scoured or filled.
 
