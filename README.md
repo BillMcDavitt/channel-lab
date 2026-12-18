@@ -1,4 +1,4 @@
-# Channel Lab | The Channel Restorationist
+# Single Cross-section analysis | The Channel Restorationist
 
 **[Launch Channel Lab](https://billmcdavitt.github.io/channel-lab/)** · [Try the sample survey](#try-the-cedar-creek-survey) · [Bring your own data](#bring-your-own-data)
 
